@@ -8,7 +8,7 @@ d)lib %btick2%/qlib/proto/proto.q
 .proto.summary:{} 
 .import.require "%btick2%/qlib/proto/unparse.q";
 
-.proto.operator0:1!update tipe:type@'e,fnc:e from update e:{first first .[parse;enlist x;x]}@'e from ("*s";"\t ") 0: `$.import.cpath ":%btick2%/qlib/proto/proto.csv"
+.proto.operator0:1!update tipe:type@'e,fnc:e from update e:{first first .[parse;enlist x;x]}@'e from ("*s";enlist"\t") 0: `$.import.cpath ":%btick2%/qlib/proto/proto.csv"
 
 .proto.operator0,:`e`nme`tipe`fnc!(":";`Return;type":";::);
 
